@@ -14,8 +14,8 @@ These are functional boundaries, not a mandate for separate services, pods or al
 
 | Module id | Responsibility | Depends on |
 |---|---|---|
-| workflow-profiles | Select Osmani or Pocock; preserve upstream skill identity, workflow and approval requirements; disclose and justify deviations | — |
-| team-execution | Mission coordinator, relevant specialists, independent parallel work, durable results, verification, independent review, functional acceptance, release, closeout and proportionate retrospective | workflow-profiles |
+| workflow-profiles | Optional Osmani/Pocock guidance; preserve explicit preferences and actual source identity across delegation and recovery | — |
+| team-execution | Accountable coordination, relevant specialists, safe independent work, durable results, proportionate verification/review, functional acceptance and authorized release/closeout | workflow-profiles |
 | mobile-control | Start/resume work, inspect coordinator and specialist progress, answer questions, interrupt/steer and approve from a mobile browser | team-execution |
 | mcp-access | Delegate work, inspect status/results and interrupt through a compatible MCP client; determine v1 inclusion through actual feasibility analysis | team-execution |
 
@@ -24,15 +24,15 @@ Assess MCP feasibility during specification without waiting for mobile implement
 
 ## Team responsibilities
 
-The coordinator reads coordination issues, specifications and authoritative sources directly, assigns work, tracks scope/dependencies/progress, follows the selected workflow and updates the tracker. Reconcile changed instructions rather than inventing requirements. GitHub/Bitbucket access must be verified.
+The coordinator reads the mission and relevant current authority, assigns work, manages dependencies and keeps the existing tracker useful. Honor explicit user preferences without imposing an exclusive-author workflow. Verify the repository access needed for actual operations.
 
-Relevant specialists cover PM, analysis, architecture, UX/UI, development, testing and DevOps. Independent activities may run concurrently once shared contracts are settled. The independent reviewer is distinct from implementers, uses a separate context and checks the original requirements, exact revision, diff and evidence before merge; re-review material corrections.
+Relevant responsibilities cover PM, analysis, architecture, UX/UI, development, testing and DevOps; they need not each be separate agents. Run independent activities concurrently with safe write ownership. Multiple active workstreams may coexist; serialize only actual shared-write or integration conflicts.
 
-Analyst/QA owns functional acceptance. Invoke security/privacy expertise for relevant authentication, credentials, personal data, exposed services and permissions. Coordinator owns documentation and closeout with reviewer verification. DevOps includes reliability, observability and rollback; data/performance expertise is conditional.
+Check the original functional need and error paths. Use security/privacy expertise for relevant authentication, credentials, personal data, exposed services and permissions; DevOps includes reliability, observability and rollback. Data/performance expertise is conditional.
 
-Retrospectives occur after mission completion, merge, release verification when applicable and closeout, not after every task/PR. Bring one forward only for recurring problems compromising execution. Propose evidence-based improvement issues in Agent OS or the affected repository after checking duplicates; include impact, minimal change and benefit verification. Do not automatically modify authoritative rules.
+Independent review is available when required by branch policy, acceptance criteria or material risk. It examines the relevant requirement, exact revision/diff and evidence without inheriting the implementer's verdict; refresh it for material corrections. Neither independent review nor a dedicated reviewer is mandatory for every change.
 
-Use Pocock's own retro where applicable. Verify Osmani guidance; absent upstream coverage, label the requested retrospective as a user extension without importing Pocock skills.
+Keep affected authoritative sources current at closeout. Retrospectives and complete skill inventories serve concrete learning questions or explicit requests, not universal completion gates. Propose process changes only for evidenced gaps; preserve genuine approval and authority constraints.
 
 ## Cross-cutting constraints
 
@@ -41,7 +41,7 @@ Prefer homelab only with proportionate implementation/operating effort. Choose a
 ## Specification index
 
 - [workflow-profiles](SPEC-workflow-profiles.md): Active behavioral authority; bounded module acceptance is recorded in the outcome source below.
-- [team-execution](SPEC-team-execution.md): Active specification; approved temporary task set has [bounded native execution evidence and complete selected-profile inventories](tasks/team-execution-evidence.md). The sandbox's exact-head final review is [Task50](https://github.com/skunklabs-uk/agent-os/issues/50). The subsequent real Osmani pilot is merged and closed with an explicitly accepted evidence-retention exception; [the owning closeout decision](https://github.com/skunklabs-uk/waypoint-db/issues/20#issuecomment-6116611891) records its outcome and limits. The separate [positive Pocock delivery](tasks/team-execution-evidence.md#positive-pocock-delivery--iwant523) is now observed on IWANT#523. The independent final review at9559131 has no remaining findings; the Product Owner accepted the bounded module and authorized Agent OS documentation PR/merge on 2026-10-12.
+- [team-execution](SPEC-team-execution.md): Active specification. Historical [bounded native execution evidence and selected-profile inventories](tasks/team-execution-evidence.md) retain the original experiments, not recurring procedures. The sandbox's exact-head final review is [Task50](https://github.com/skunklabs-uk/agent-os/issues/50). The real Osmani pilot is merged and closed with an explicitly accepted evidence-retention exception; [its owning closeout decision](https://github.com/skunklabs-uk/waypoint-db/issues/20#issuecomment-6116611891) records the outcome and limits. A separate [positive Pocock delivery](tasks/team-execution-evidence.md#positive-pocock-delivery--iwant523) was observed on IWANT#523. Final review at9559131 had no remaining findings; on 2026-10-12 the Product Owner accepted the bounded module and authorized Agent OS documentation PR/merge.
 - mobile-control, mcp-access: mission35 resta aperta. La distinta UI upstream
   OMP di [Homelab #2095](https://github.com/skunklabs-uk/homelab/issues/2095)
   è stata ritirata e il closeout non dimostra il controllo mobile del team né
@@ -52,7 +52,7 @@ The accepted workflow-profiles and team-execution outcomes and their bounded evi
 
 ## Process trace
 
-The issue was created after interview-me/idea-refine before specification. This was an unjustified sequencing deviation, explicitly acknowledged. Recovery: approve this map, then follow Specify → Plan → Tasks → Implement per module according to Osmani's spec-driven-development. Map approval does not approve any module spec, plan, implementation, merge or deployment.
+The original issue was created after interview-me/idea-refine before specification, acknowledged then as a sequencing deviation. Map and module approvals subsequently followed the original Osmani process. This history does not impose that phase sequence on current work. Map approval alone does not authorize module implementation, merge or deployment.
 
 ## Ambito del ritiro e stato corrente
 

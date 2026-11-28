@@ -16,7 +16,7 @@ The goal is to reduce repetitive manual work, keep decisions in the repository, 
 - [`rfcs/RFC-0001-principles.md`](rfcs/RFC-0001-principles.md)  
   The founding principles that govern the project.
 
-- [`PROMPT-HANDOFF.md`](PROMPT-HANDOFF.md): prompt and handoff classification policy and model-selection guidance for main and delegated tasks.
+- [`PROMPT-HANDOFF.md`](PROMPT-HANDOFF.md): concise handoff and model-selection guidance.
 
 ## Current mission
 
@@ -41,7 +41,7 @@ Keep the repository lean. Introduce new documents, directories, workflows, or au
 
 ### Prompt, handoff, and model-selection guidance
 
-[`PROMPT-HANDOFF.md`](PROMPT-HANDOFF.md) is the authoritative policy: each generated prompt or handoff must begin with YAML front matter, except conversational replies; it also guides model selection when the client allows it. It is a standalone native instruction file: Codex can load it as `$CODEX_HOME/AGENTS.md`, and OMP as `RULES.md` in the active agent directory, including each named profile. Use a persistent checkout and preserve existing instructions instead of replacing them. OMP task subagents do not inherit `AGENTS.md`; the native `RULES.md` is required for their coverage. The project scaffold refers to the policy but does not synchronize existing projects.
+[`PROMPT-HANDOFF.md`](PROMPT-HANDOFF.md) is the authoritative policy for useful handoffs and proportionate model selection; generated prompts do not require YAML front matter. Codex can load it as `$CODEX_HOME/AGENTS.md`, and OMP as `RULES.md` in the active agent directory, including named profiles. Use a persistent checkout and preserve existing instructions. The project scaffold refers to the policy but does not synchronize existing projects.
 
 Update the persistent checkout through the repository's normal reviewed workflow; do not remove or move it while instruction paths point to it. Check each runtime's effective home and profile and verify loading in a new session after changes. Existing Codex sessions must be reopened; OMP reloads rules on a new session or `/new` or `/clear`. To remove the installation, first inspect and remove only links created for it, preserving pre-existing instructions. These instructions guide model behavior; they do not enforce it.
 
@@ -139,13 +139,4 @@ After initialization, copied files belong to the new repository. Future changes 
 
 ## Aligning an existing project
 
-Do not use `init-project.sh` to overwrite a populated repository. To align a local `AGENTS.md` with the current template:
-
-1. Read `templates/project/AGENTS.md`, the local `AGENTS.md`, and the project's `Active` sources governing the current work.
-2. Compare how the rules behave, not just their wording, and preserve local constraints required by the domain.
-3. Resolve factual differences or differences with a single clear correction directly.
-4. When a difference changes authority, autonomy, stop conditions, or mission continuity, use `grill-with-docs` or `interview-me` to show the Product Owner the current behavior, proposed behavior, and minimal patch, and ask them to confirm the choice.
-5. Apply only approved changes, without replacing the entire local `AGENTS.md` with the template.
-6. Verify that each stop condition has a clear scope, a blocked task does not automatically stop the mission, and already authorized and determined next steps continue without mechanical confirmations.
-
-The first alignment must remain manual. Automating comparison or patching makes sense only after observing several cases where the process is repeatable without losing necessary local rules.
+Do not overwrite a populated repository with `init-project.sh`. When alignment is authorized, compare the current template with local instructions and applicable project sources; preserve domain-specific constraints and update only the rules affected. A blocked action does not stop independent authorized work.

@@ -16,7 +16,7 @@ L'obiettivo è ridurre il lavoro manuale ripetitivo, mantenere le decisioni nel 
 - [`rfcs/RFC-0001-principles.md`](rfcs/RFC-0001-principles.md)  
   Principi fondanti che governano il progetto.
 
-- [`PROMPT-HANDOFF.md`](PROMPT-HANDOFF.md): policy di classificazione per prompt e handoff e criteri di scelta del modello per gli incarichi principali e delegati.
+- [`PROMPT-HANDOFF.md`](PROMPT-HANDOFF.md): indicazioni essenziali per handoff e scelta del modello.
 
 ## Missione corrente
 
@@ -41,7 +41,7 @@ Il repository deve rimanere essenziale. Nuovi documenti, cartelle, workflow o au
 
 ### Policy per prompt, handoff e scelta del modello
 
-[`PROMPT-HANDOFF.md`](PROMPT-HANDOFF.md) è la policy autorevole: richiede un front matter YAML per ogni prompt o handoff generato, escluse le risposte conversazionali, e guida la scelta del modello quando il client la consente. È un file di istruzioni native autonomo: Codex può caricarlo come `$CODEX_HOME/AGENTS.md` e OMP come `RULES.md` nella directory agent attiva, inclusi i singoli profili. Usare un checkout persistente e preservare le istruzioni esistenti invece di sostituirle. I task subagent OMP non ereditano `AGENTS.md`: per coprirli serve il `RULES.md` nativo. Lo scheletro di progetto rimanda alla policy ma non sincronizza i progetti esistenti.
+[`PROMPT-HANDOFF.md`](PROMPT-HANDOFF.md) è la policy autorevole per handoff utili e scelta proporzionata del modello; i prompt generati non richiedono front matter YAML. Codex può caricarla come `$CODEX_HOME/AGENTS.md` e OMP come `RULES.md` nella directory agent attiva, inclusi i profili nominati. Usare un checkout persistente e preservare le istruzioni esistenti. Lo scheletro di progetto rimanda alla policy ma non sincronizza i progetti esistenti.
 
 Aggiornare il checkout persistente tramite il normale workflow revisionato del repository; non rimuoverlo né spostarlo mentre i percorsi delle istruzioni vi puntano. Verificare home e profilo effettivi di ciascun runtime e il caricamento in una nuova sessione dopo le modifiche. Le sessioni Codex precedenti vanno riaperte; OMP ricarica le regole in una nuova sessione o con `/new` o `/clear`. Per rimuovere l'installazione, ispezionare e rimuovere soltanto i link creati per essa, preservando le istruzioni preesistenti. Le istruzioni guidano il comportamento del modello; non lo impongono tecnicamente.
 
@@ -137,13 +137,4 @@ Dopo l'inizializzazione, i file copiati appartengono al nuovo repository. Le mod
 
 ## Riallineare un progetto esistente
 
-`init-project.sh` non deve essere usato per sovrascrivere un repository già popolato. Per riallineare un `AGENTS.md` locale al template corrente:
-
-1. leggere `templates/project/AGENTS.md`, l'`AGENTS.md` locale e le fonti `Active` del progetto che governano il lavoro corrente;
-2. confrontare il comportamento delle regole, non la sola formulazione, e preservare i vincoli locali necessari al dominio;
-3. risolvere direttamente le differenze fattuali o correggibili in modo univoco;
-4. quando una differenza modifica autorità, autonomia, condizioni di stop o continuità della missione, usare `grill-with-docs` o `interview-me` per mostrare al Product Owner il comportamento attuale, quello proposto e la patch minima, chiedendo conferma della scelta;
-5. applicare solo le modifiche approvate, senza sostituire integralmente l'`AGENTS.md` locale con il template;
-6. verificare che ogni stop condition abbia un perimetro chiaro, che il blocco di un task non fermi automaticamente la missione e che il lavoro successivo già autorizzato e determinato continui senza conferme meccaniche.
-
-Il primo riallineamento deve restare manuale. Automatizzare il confronto o la patch ha senso solo dopo aver osservato più casi in cui il processo risulta ripetibile senza perdere regole locali necessarie.
+Non usare `init-project.sh` per sovrascrivere un repository popolato. Quando il riallineamento è autorizzato, confrontare il template corrente con le istruzioni locali e le fonti applicabili; preservare i vincoli specifici del dominio e aggiornare solo le regole interessate. Il blocco di un'azione non ferma il lavoro indipendente autorizzato.
