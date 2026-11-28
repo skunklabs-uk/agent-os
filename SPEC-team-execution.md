@@ -1,49 +1,47 @@
 # Spec: team-execution
 
-**Status:** Active behavioral authority — specification approved on 2026-10-10; bounded module outcome accepted on 2026-10-12. [Acceptance, evidence and retained limits](tasks/team-execution-evidence.md#direct-product-owner-acceptance-and-current-authority) own the current delivery authority.
+**Status:** Active behavioral authority — specification approved on 2026-10-10; bounded module outcome accepted on 2026-10-12. The requirements below reflect the approved simplification. [Acceptance, evidence and retained limits](tasks/team-execution-evidence.md#direct-product-owner-acceptance-and-current-authority) preserve the historical delivery decisions, not a universal execution checklist.
 **Module:** team-execution.
 **Parent:** [approved capability map](CAPABILITY-MAP-agent-team.md).
 **Dependency:** [workflow-profiles](SPEC-workflow-profiles.md), accepted in its documented bounded scope.
 **Tracking:** [mission35](https://github.com/skunklabs-uk/agent-os/issues/35).
-**Method:** Osmani at1401c8b8030e023baeebb31781a6653fe8e93026. Pocock is a separately selected product profile, not this specification's execution method.
+**Historical method:** Osmani at1401c8b8030e023baeebb31781a6653fe8e93026; Pocock was exercised separately. These sources do not impose an exclusive-author workflow on every mission.
 **Language:** English is authoritative by user instruction; product-owner summaries are in Italian.
 
 ## Objective
 
-Give the user one mission coordinator who can turn approved work into verified, reviewable changes using only the relevant specialists. Reduce repetitive handoffs while preserving the chosen author's workflow, product decisions, exact reviewed revision and separate deployment authorization.
+Give the user one accountable mission coordinator who turns approved work into verified changes using relevant specialists and proportionate judgment. Continue independent authorized work through local blockers, preserve product decisions and delivery authority, and avoid repetitive handoffs.
 
-The preferred deliverable is reusable coordination guidance as a skill; a smaller project-level prompt is acceptable when it satisfies the same outcomes. Native runtime configuration and existing skills come first. No additional coordinator artifact is justified merely because a candidate already exists.
+Prefer eliminating unnecessary coordination, then existing guidance and native runtime facilities. A small project prompt or reusable skill is justified only by a concrete gap those options cannot cover.
 
 ## Confirmed inputs and limits
 
 - The approved capability map places this module after workflow-profiles and before mobile-control/mcp-access.
 - The workflow-profiles [outcome](tasks/workflow-profiles-evidence.md#accepted-outcome-and-closeout) proves native profile propagation, read-only observation concurrency and bounded gate/recovery behavior. It does not prove isolated implementation workers, full delivery, mobile/MCP, interactive setup or inviolable enforcement.
-- User clarifications in [mission35](https://github.com/skunklabs-uk/agent-os/issues/35#issuecomment-6098056024) require proportional specialist selection, clean-context review, functional acceptance, documentary closeout and mission-level retrospective.
-- The [preparatory candidate assessment](https://github.com/skunklabs-uk/agent-os/issues/35#issuecomment-6099400149) describes mission-team v0.3, not approved implementation. Its ZIP is not a repository artifact inspected in this phase. Its reported hashes/content are assessment provenance, not a fresh local validation or adoption decision.
-- OMP18.8.7 atb07a1c146d0d12cfc855a2c65d52f892ef319040 remains the investigated candidate. Plan must verify the actual runtime/version and compatibility before choosing commands or relying on capabilities.
+- The original [mission35 clarifications](https://github.com/skunklabs-uk/agent-os/issues/35#issuecomment-6098056024) and [candidate assessment](https://github.com/skunklabs-uk/agent-os/issues/35#issuecomment-6099400149) explain the original review, retrospective and inventory experiments. Those procedures are not universal requirements after the approved simplification. The assessment of mission-team v0.3 was not implementation approval; its ZIP and reported hashes are assessment provenance, not fresh local validation.
+- OMP18.8.7 atb07a1c146d0d12cfc855a2c65d52f892ef319040 was the investigated runtime. Verify the actual runtime and relevant capabilities before relying on version-specific behavior.
 - The Active REQ-0001 Codex/Developer Workspace contract remains unchanged. This module cannot silently migrate that consumer or authorize other repositories.
 
 ## Functional requirements
 
-1. **One accountable coordinator.** Read original mission requirements, Active authority and current tracker decisions directly. Record goal, scope, selected profile/pin, phase, acceptance criteria, artifacts, ownership, pending decisions and the next permitted action in the existing authoritative mission record. Distinguish observed facts, deductions and missing prerequisites. Do not infer current work from filenames or timestamps.
-2. **Relevant specialists.** Assign analysis/functional acceptance, architecture, tech lead/development, UX/UI, QA and DevOps only where the task needs them. Security/privacy, data and performance expertise are conditional on actual risk. A role is a responsibility, not a mandatory always-running agent. A small hotfix must not automatically create a new spec, checkpoint or specialist team beyond applicable rules.
-3. **One workflow per mission.** Carry the selected upstream, exact real sources and phase rules into each assignment. Use only that author's methodological skills. Coordination guidance is an explicitly justified integration layer, not another methodology or replacement for using-agent-skills/ask-matt. Missing, unavailable or foreign skills produce a disclosed gap, never another author's fallback.
-4. **Actual invocation and setup.** Verify what the runtime permits for user-invoked skills, including a user-only coordination candidate. Profile selection is not blanket authorization to invoke every step. For Pocock, missing first-engineering setup must be communicated through /setup-matt-pocock-skills and block all dependent progression, including after seam approval. Persist exact remaining user actions and invocation evidence. Preserve original phase/context rules; do not promise unattended progression the selected source/runtime does not support.
-5. **Work graph and ownership.** Reuse the profile's selected tracker/artifact for tasks, dependencies and acceptance; no parallel ledger. State worker inputs, permitted writes, base revision, result destination and integration responsibility. Parallelize only independent work after shared contracts are settled. Prefer separate worktrees/checkouts for independent writers; serialize shared contracts and integration. If safe writer isolation is unavailable, report the limitation and use an honest sequential path rather than claiming parallel implementation.
-6. **Real workers and durable returns.** Use actual runtime agents where available, not simulated reviews or invented parallelism. Return changed paths/revisions, actual checks, evidence, unresolved findings and source-faithful next actions. The coordinator validates profile/phase/scope consistency before integrating results; elapsed duration alone does not prove overlapping execution.
-7. **Implementation and acceptance.** Apply the selected author's TDD before new executable logic. Preserve RED/GREEN observations and approved seams where required. Analyst/QA checks the original functional need and error paths, not only passing technical tests. Document-only work does not fabricate TDD or application builds. Integration repeats the smallest checks affected by combined changes.
-8. **Independent review.** A reviewer does not implement the reviewed work and starts with a separate context, without implementer conversation or inherited verdict. Supply original requirements, Active sources, source pins, exact base/head/diff and evidence; clean context is not missing context. Require an examined SHA, actual checks, severity-ranked findings and explicit limitations. Resolve blocking findings and re-review material corrections on the final head. A model or role name alone does not prove independence.
-9. **Checks and delivery authority.** Read actual required checks and branch policy on the exact final revision. Fix genuine failures within scope, repeat relevant verification and obtain the applicable review. No merge on failed/unknown required checks, a stale reviewed head or missing authorization. No workflow CI means N/A with a concrete explanation, not invented green CI. Retry paid/broken CI only under RFC-0001's cost rules. Explicit existing delegation can cover PR and merge without another mechanical confirmation; it cannot silently replace a gate required by the selected source or product authority.
-10. **Separate deployment.** After an authorized merge, report PR, exact merge SHA and a proportionate smoke test. Deployment requires a distinct explicit user OK after the smoke test. Neither continue nor merge grants production permission. A documentation delivery must not invent a deployed application to satisfy this step.
-11. **Recovery with pending decisions.** Recover identity, phase, source/artifact pointers, worker results, ownership and every unresolved prerequisite from authoritative artifacts. The next action names the conjunction of required approvals/setup/invocation/scope conditions. Distinguish same-session resume from artifact-only fresh recovery; do not rely on a prior chat for a stronger claim. Interrupted worker/process liveness is a separate measured behavior, not inferred from saved files. Preserve Pocock context-window constraints and disclose any unsupported recovery step.
-12. **Retrospective and closeout.** At mission completion, after merge/release verification when applicable or a motivated no-merge closeout, review evidenced mistakes/rework/manual interventions. Invoke Pocock's own retro through its supported user invocation; the Osmani mission retrospective is the explicit user-requested extension, not an imported Pocock skill. Earlier retrospectives require recurring problems that compromise execution. Propose changes/issues only for significant evidenced gaps and with required authority, after duplicate checks. Never edit global process rules automatically.
-13. **Complete selected-profile inventory.** At closeout derive the inventory from the current pinned upstream manifest plus the actual resolved runtime catalog. Record each selected-profile skill's source/revision and one evidence-backed outcome. Proposed compact outcomes: EXECUTED, AVAILABLE_NOT_USED, CATALOGUED_UNAVAILABLE, NOT_VERIFIED. Record runtime availability/invocation restrictions separately so availability is not confused with execution. Catalogue beta/misc entries honestly rather than assuming all are usable. Excluded-author skills are not unused skills. Render the actual route with evidence pointers in the existing closeout location; do not create another permanent catalog/tracker. Reuse upstream-reference diagrams where suitable; derived pictures are not process authority.
+1. **Accountable coordination.** Read the original mission and relevant current authority. Reuse the existing mission record for scope, ownership, dependencies, material decisions, evidence and unfinished work. Keep enough context for recovery without imposing a form or parallel ledger. Distinguish observations, inferences and unknowns.
+2. **Relevant responsibilities.** Use specialists only where they add value: analysis/functional acceptance, architecture, development, UX/UI, QA and DevOps; security/privacy, data and performance depend on actual risk. A responsibility need not be a separate agent. Small work does not require a team, spec or checkpoint.
+3. **Guidance without workflow lock-in.** Honor explicit user choices and applicable project rules. Reuse relevant skills with honest source/version identity; guidance from different authors may be combined when useful and compatible. A profile is not an exclusive catalog or a new source of authorization. Explain a material departure from an approved commitment, not every tactical choice.
+4. **Actual invocation and setup.** Use only supported runtime actions. A user-only invocation or missing setup blocks the action that needs it, not unrelated preparation or implementation. Give the user the precise remaining action when their participation is necessary; never claim an invocation or capability that was not observed.
+5. **Independent work and ownership.** Identify task dependencies, permitted writes and integration ownership. Run independent tasks concurrently when safe; settle only the contracts they actually share. Isolate writers where necessary, or serialize overlapping edits. Multiple active workstreams are allowed; there is no single-wave restriction.
+6. **Real workers and returns.** Use actual agents when delegation helps, never simulated workers or reviews. Return changed paths/revisions, checks actually run, unresolved findings and useful next actions. The coordinator resolves inconsistencies and verifies the affected integrated result. Duration alone does not prove concurrency.
+7. **Implementation and functional acceptance.** Check the original need and relevant error paths, not just technical test success. Use the smallest meaningful checks for the changed behavior and its callers, including test-first work where applicable. Documentation work does not need fabricated application builds or TDD evidence.
+8. **Review where warranted.** Use independent review when required by branch policy, explicit acceptance criteria or material risk; otherwise targeted self-review may suffice. An independent reviewer examines the original need, relevant authority, exact revision/diff and evidence without inheriting an implementer's verdict. Re-review material corrections affecting that verdict.
+9. **Delivery authority.** Honor actual branch policy, required checks, permissions and applicable review on the final revision. Do not merge with failed/unknown required checks, stale required review or missing authorization. Absent CI is not green CI. Existing delegation can authorize PR and merge without repeated confirmation; new spending remains subject to RFC-0001.
+10. **Separate deployment.** After an authorized merge, report the exact merge revision and proportionate smoke evidence where applicable. Deployment requires distinct explicit user authorization after the smoke test; continue or merge is not production permission. Documentation delivery does not invent a deployed application.
+11. **Recovery and continuation.** Recover scope, relevant guidance, worker results, ownership and unresolved prerequisites from authoritative artifacts. Resume the next authorized action without mechanical confirmation. Block only dependent work; continue independent work. Saved results do not prove interrupted processes remain alive. State limits of artifact-only recovery honestly.
+12. **Proportionate closeout.** Reconcile sources made inaccurate by the work and retain durable decisions, results and limits once in their authoritative location. A retrospective or full skill inventory is useful only for a specific question, recurring problem or explicit request; neither is a universal completion gate. Propose process changes only for evidenced gaps, without automatically editing global rules.
 
 ## Native-first decision boundary
 
-Plan compares native OMP context/configuration plus the existing mission artifact and selected upstream skills against a minimal project prompt and the mission-team candidate. For any added artifact, record the actual uncovered coordination failure, alternatives, impact and minimum necessary content. KEEP native facilities where sufficient; DELETE redundant coordination machinery. A justified reusable skill must be classified and tested as coordination/integration, including its invocation metadata and profile isolation. No custom router, database, policy engine, relay or persistent service is selected here.
+Prefer deletion, reuse, native facilities and standard tools before minimal custom coordination. Add an artifact only when it solves a concrete uncovered failure; explain why simpler alternatives are insufficient and what maintenance it introduces. No custom router, database, policy engine, relay or persistent service is selected here.
 
-Ownership is decided only after that comparison. Agent OS owns the approved specification/mission. A global skill would belong in its owning skills repository only under separately approved implementation scope; the candidate assessment does not authorize that write. Pilot implementation likewise requires an explicitly selected, authorized repository and slice. No new repository, service, VM or homelab change is authorized by this specification.
+Agent OS owns this specification and mission. A global skill belongs in its owning skills repository only within authorized scope. A pilot requires an authorized repository and slice. Candidate assessments do not authorize other-repository writes, new repositories, services, VMs or homelab changes.
 
 ## Commands and project structure
 
@@ -54,61 +52,46 @@ git diff --check origin/main...HEAD
 git diff origin/main...HEAD -- SPEC-team-execution.md CAPABILITY-MAP-agent-team.md
 ```
 
-There is no application build, test or dev-server command for this specification. Plan must verify exact-version runtime commands and native isolation/authorization settings before executable trials. Do not invent SDK startup/provider discovery or repeat the rejected hyper.charm.land path. Any authenticated proof uses existing operator login without displaying/copying credentials; missing login is an operator prerequisite, not a request for secrets in chat.
+There is no application build, test or dev-server command for this specification. Verify relevant runtime commands and native isolation/authorization settings before executable trials. Do not invent SDK startup/provider discovery or repeat the rejected hyper.charm.land path. Any authenticated proof uses existing operator login without displaying/copying credentials; missing login blocks only the dependent operation and is not a request for secrets in chat.
 
 - SPEC-team-execution.md: this module's behavioral specification.
 - CAPABILITY-MAP-agent-team.md: module boundary/dependency index.
 - tasks/workflow-profiles-evidence.md: accepted provider-module outcome and native startup constraints.
 - requirements/ and rfcs/: governing Active authority.
-- Existing mission issue/profile tracker: authoritative work state and eventual closeout; future plan/task/evidence paths selected only in their approved phase.
+- Existing mission issue/tracker: authoritative work state and closeout; reuse it for any further authorized work.
 
-## Style and contract example
+## Handoffs
 
-Use kebab-case module/task identifiers, original upstream skill names and exact revisions. Keep model/runtime observations distinct from methodological requirements. Example semantic handoff, not a new mandatory runtime schema:
-
-```text
-module: team-execution
-profile: osmani
-phase: implement
-base: <actual-git-sha>
-worker-scope: <owned-paths-and-acceptance>
-pending: <all-unresolved-prerequisites>
-next-permitted-action: <action-with-explicit-conditions>
-result: <artifact-and-check-pointers>
-```
+Use original upstream skill names and actual revisions where relevant. Give workers the goal, owned scope, dependencies, result destination and evidence needed to act independently. Reuse existing task artifacts rather than imposing a new handoff schema.
 
 ## Acceptance scenarios and verification strategy
 
-| Scenario | Required observable evidence |
+| Scenario | Observable outcome |
 |---|---|
-| Start a mission and choose relevant responsibilities | One selected profile/pin, original requirement and proportionate role assignments; no fixed seven-agent ceremony. |
-| Implement two independent small tasks | Actual separate writers, explicit ownership/base, observed overlapping work, integration and relevant checks; no shared-file conflict hidden as success. |
-| One dependent activity is blocked | A real approval/setup/invocation prerequisite stops it while authorized independent work proceeds; next action preserves all open conditions. |
-| Exercise Pocock invocation and missing setup | Actual supported user invocation, disclosed setup prerequisite and restart behavior; no foreign fallback or automated user-only step inferred from initial choice. |
-| Introduce executable logic in the authorized pilot | Selected-method RED/GREEN evidence, actual worker return, integrated result and analyst/QA acceptance. Documentation-only cases state why TDD does not apply. |
-| Reviewer finds a controlled defect | Real clean-context review of original requirement/exact SHA; correction, relevant check and independent re-review of final head. |
-| Checks fail or authorization is missing | Correct NO-GO on affected delivery; eventual genuine green checks in an authorized environment or explicit blocker, never CI bypass or artificial production failure. |
-| Merge an authorized delivery | PR/head/base/review/check/merge evidence and exact SHA; user smoke instructions; no deployment before separate user OK. |
-| Restart with worker results and a pending decision | Separate same-session and fresh-artifact observations recover full corrected contract; missing prerequisite cannot be reconstructed only from chat. |
-| Close the selected-profile mission | One authoritative complete inventory/route with evidence-backed states, source-faithful retrospective and reconciled/archived documents. No automatic issue farm or other-profile unused inventory. |
+| Start a mission | Original requirement, approved scope and relevant responsibilities are understood without a fixed team or compulsory profile-selection ceremony. |
+| Implement independent tasks | Actual workers, safe write ownership and integrated results; concurrency is claimed only when observed. |
+| One activity is blocked | The dependent action waits for its real prerequisite; authorized independent work continues. |
+| A skill or setup is unavailable | The limitation is disclosed accurately; supported alternatives within authority are considered without pretending the missing action ran. |
+| Implement a bounded change | The original functional need and affected error paths are checked proportionately. Documentation-only work does not fabricate executable proof. |
+| Review or checks reveal a defect | Fix the cause, repeat affected checks and refresh required review; do not bypass branch policy or authorization. |
+| Merge and recover work | Exact delivery evidence and durable context support authorized continuation; deployment remains separately authorized. |
+| Close the mission | Affected authoritative sources reflect the result and remaining limits, without mandatory retrospective or complete skill inventory. |
 
-Use small real acceptance slices and actual native transcripts, selected-source identity checks and repository verification. Preserve originals and corrected observations in durable reviewer-accessible material after privacy inspection. Unit/regression tests cover new executable logic; tools/framework are chosen from the authorized pilot's existing stack, not added for ceremony. Runtime inference, CI execution and repository writes require their existing spending/permission authority. No live model or CI run is authorized merely by this Draft.
+Use small real acceptance slices and existing tooling. Preserve relevant original and corrected observations with privacy protection. Runtime inference, CI and repository writes require their existing cost and permission authority; a specification alone does not grant them.
+
+Historical acceptance includes complete selected-profile inventories, source-specific setup/recovery exercises and clean-context final reviews. Their original observations and limits remain in the linked evidence; they are not recurring requirements for every task or mission.
 
 ## Boundaries
 
-**Always:** read original authority; retain one selected method; verify identities and actual actions; preserve all pending prerequisites; use proportionate specialists/checks; serialize integration; record exact reviewed/tested revisions; use native auto-QA-off and authorized-provider restrictions from the accepted dependency before runtime tests.
+Apply [RFC-0001](rfcs/RFC-0001-principles.md) for authority, proportionate verification, security, integrity, licensing and costs. Within approved scope, choose local reversible actions autonomously, make consequential uncertainty visible and continue independent work.
 
-**Ask first:** change selected profile or product scope, bypass an upstream gate, add architecture/persistent services, change authentication/permissions, write to another repository, incur new costs, choose a pilot with material operational consequences, or deploy. Technical choices already approved, local and reversible are autonomous.
+This module does not authorize scope expansion, credential migration, global operator changes, wider consumer permissions, spending outside existing limits or deployment. Never fabricate workers, review, CI or acceptance, erase failed proof, or merge against applicable branch policy.
 
-**Never:** simulate agents/review/CI, mix methodological families, migrate credentials, modify global operator configuration, expand consumer permissions, retry blocked external discovery, erase failed raw proof, merge on stale/failing required checks, or treat chat as the only durable record.
+## Approval scope and historical decisions
 
-## Approval scope and remaining decisions
+The original specification approval on 2026-10-10 enabled planning; it did not authorize implementation, other-repository writes, migration, deployment or spending outside existing limits. The later acceptance at9559131 authorized Agent OS documentation PR/merge and subsequent mobile/MCP specification, not IWANT main merge or deployment. The completed execution plan is archived.
 
-This specification proposes the behavior to approve, not an implementation choice. The specific native/prompt/skill approach, exact ownership/pilot and executable commands are Plan decisions after approval; no attachment is required to approve these product requirements. The four closeout outcome labels are proposed vocabulary, not evidence already collected.
-
-The user approved this specification in a later turn on 2026-10-10. Its approval alone does not authorize implementation, other-repository writes, deployment, migration or spending outside existing limits. The user’s specification approval enables Plan; prior workflow-profiles merge authority does not automatically approve this new module's later phase gates.
-
-The later module acceptance at9559131 authorizes Agent OS documentation PR/merge and subsequent mobile/MCP specification, subject to their own gates. It does not authorize IWANT main merge or deployment. The completed execution plan is archived; the requirements in this specification remain Active.
+Those delivery decisions and retained limits remain historical authority for their bounded outcomes. The requirements above govern current coordination; the original phase sequence, proposed inventory labels and review/retrospective experiments do not create new approval gates.
 
 ## Primary sources
 
