@@ -1,8 +1,8 @@
 # RFC-0001 – Principi fondanti della Software Factory
 
 **Stato:** Active
-**Versione:** 0.2.0
-**Ultima modifica:** 2026-11-28
+**Versione:** 0.2.1
+**Ultima modifica:** 2026-12-03
 
 ## Scopo
 
@@ -34,7 +34,7 @@ Non esiste un limite universale di una sola missione attiva per repository. Prio
 
 L'esecutore DEVE portare a termine quanto raggiungibile nella missione, senza fermarsi alla conclusione di una fase o trasformare miglioramenti facoltativi in prerequisiti. Se requisiti o mezzi approvati perdono utilità, ne propone la revisione motivata; non cambia unilateralmente l'obiettivo o i vincoli.
 
-Il closeout comprende il risultato verificato e il riallineamento delle fonti autorevoli effettivamente interessate. Gli artefatti temporanei prodotti dal lavoro si rimuovono quando inutili, preservando evidenze necessarie e lavoro altrui. Cambiamenti interni senza effetto sulla conoscenza operativa non richiedono documentazione artificiale.
+Il closeout comprende il risultato verificato, il riallineamento delle fonti autorevoli effettivamente interessate e l’housekeeping del perimetro della missione. Si rimuovono artefatti e risorse temporanei non più necessari e si riconciliano gli stati operativi resi superati dal lavoro. Per le attività Git, questo comprende il riordino dei branch e dei worktree pertinenti e il riallineamento con il remoto previsto dall’incarico, preservando lavoro non integrato, evidenze necessarie e attività concorrenti. Eventuali attività necessarie di chiusura ancora impedite sono rese esplicite, senza dichiarare completo il closeout. Cambiamenti interni senza effetto sulla conoscenza operativa non richiedono documentazione artificiale.
 
 ### Autorizzazione e ampliamento dello scope
 
@@ -76,7 +76,7 @@ Si sospende soltanto l'operazione per cui l'informazione mancante è indispensab
 
 Le decisioni rilevanti DEVONO avere una motivazione comprensibile e riconducibile a obiettivi, fatti e vincoli. Si conserva nelle fonti esistenti ciò che serve a manutenzione e ripresa del lavoro, senza registrare ogni passaggio.
 
-La review valuta correttezza, utilità e proporzionalità del cambiamento e delle regole direttamente interessate. Un'approvazione precedente non rende una scelta incontestabile; test superati non dimostrano da soli che un controllo serva.
+La review valuta correttezza, utilità e proporzionalità del cambiamento e delle regole direttamente interessate. Il perimetro della review segue i comportamenti e i contratti interessati: include chiamanti, chiamati o configurazioni esterni al diff quando servono a verificarne l’impatto, senza estendersi a un audit generale. Un'approvazione precedente non rende una scelta incontestabile; test superati non dimostrano da soli che un controllo serva.
 
 Skill e metodologie sono strumenti subordinati alla missione e a questa RFC. Non introducono automaticamente subagenti, wiki, ticket, refactoring preliminari, review o miglioramenti ambientali obbligatori. Le regole sovrapposte si consolidano nella fonte autorevole, invece di aggiungere eccezioni o copie; gli upstream di terzi non si modificano per esprimere un vincolo locale.
 
