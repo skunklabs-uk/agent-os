@@ -10,8 +10,6 @@ La [RFC-0001](rfcs/RFC-0001-principles.md) governa il repository. Usare la richi
 
 Portare avanti autonomamente il risultato autorizzato. Scegliere mezzi e verifiche proporzionati; circoscrivere ogni blocco all'azione interessata e continuare il lavoro indipendente. Distinguere fatti, deduzioni e punti non verificati. Preservare autorizzazioni, sicurezza, dati, licenze e vincoli economici.
 
-Per implementazioni e review applicare la [checklist della RFC-0001](rfcs/RFC-0001-principles.md#checklist-per-implementazioni-e-controlli) al comportamento interessato, senza duplicarne il testo.
-
 Aggiornare le fonti rese inesatte e mantenere un solo riferimento autorevole per informazione. Alla consegna indicare modifiche, verifiche e limiti. Usare Conventional Commits per commit e titoli delle pull request.
 
 I testi rivolti a persone sono in italiano; codice, identificatori, comandi, percorsi, output e termini tecnici restano nella forma più precisa. Scrivere in modo chiaro, senza duplicazioni o affermazioni non supportate.
