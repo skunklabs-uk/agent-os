@@ -1,8 +1,8 @@
 # RFC-0001 – Principi fondanti della Software Factory
 
 **Stato:** Active
-**Versione:** 0.2.2
-**Ultima modifica:** 2026-12-05
+**Versione:** 0.2.1
+**Ultima modifica:** 2026-12-03
 
 ## Scopo
 
@@ -113,21 +113,6 @@ Nuovi controlli e custom seguono la giustificazione sostanziale della sezione 1,
 Si riusano capacità esistenti sufficienti per isolamento, integrazione, idempotenza o recovery. Tool e framework si usano secondo la documentazione corrente e con la configurazione minima adeguata. Prima di eliminare un test o controllo si accerta che non si perda un'invariante necessaria protetta soltanto da esso.
 
 Il riesame dei controlli preesistenti è mirato ai problemi e alle decisioni del lavoro corrente: si riusano evidenze storiche pertinenti, si correggono duplicazioni e costi sproporzionati rilevanti, senza classificazioni o audit cumulativi universali. Un controllo ridondante rispetto a una capacità nativa sufficiente può essere eliminato o sostituito preservando la protezione necessaria.
-
-### Checklist per implementazioni e controlli
-
-Applicare queste domande a ogni implementazione e controllo nuovi o modificati, durante la scelta della soluzione e nella review. Includere i comportamenti e i controlli preesistenti da cui dipende la decisione, anche fuori dal diff; la profondità segue l'impatto concreto. Non richiede un audit universale né una scheda per ogni elemento: le motivazioni rilevanti restano nella PR, issue o fonte già usata.
-
-- [ ] **Esistenza giustificata.** Quale risultato autorizzato o rischio concreto rende necessario questo elemento? Cosa accade eliminandolo? La protezione è proporzionata all'ambiente, alla criticità e al disservizio accettato? La sua esistenza, i test verdi e una generica prudenza non sono giustificazioni.
-- [ ] **Alternativa upstream adeguata.** Il bisogno può sparire, oppure essere soddisfatto da ciò che esiste già, da configurazione o lifecycle nativi, da una dipendenza adeguata o da uno strumento standard mantenuto? Verificare copertura e limiti nella versione e nell'ambiente effettivi. Mantenere custom solo per il divario concreto rimasto; introdurre un prodotto più oneroso non è automaticamente una semplificazione.
-- [ ] **Semplificazione della causa e del percorso.** Si può correggere la causa o cambiare il percorso, eliminando stati, dipendenze, eccezioni, parser, retry, wrapper o controlli che il percorso stesso rende necessari? Valutare costo totale, manutenzione, falsi blocchi e onere operativo, non soltanto righe aggiunte o rimosse. Sostituire comportamento, protezioni e test insieme, preservando le invarianti necessarie.
-- [ ] **Blocchi circoscritti.** Ogni stop protegge un requisito indispensabile nell'operazione e nella risorsa realmente coinvolte? Distinguere il danno concreto dal downtime ammesso o da lavoro ricreabile. Collocare i prerequisiti prima della relativa azione rischiosa; serializzare solo operazioni incompatibili. Una fase necessaria bloccata lascia il risultato complessivo incompleto, ma consente il lavoro indipendente.
-- [ ] **Applicabilità e recupero.** Codice, configurazione, capacità, permessi, collocazione dell'esecutore e dipendenze disponibili consentono davvero il percorso, compresa la ripresa dopo interruzione? Per un'automazione, usare un lifecycle deterministico con attese finite e recovery proporzionato, riusando i meccanismi esistenti. Rendere riproducibili nel provisioning o nella configurazione le correzioni necessarie già qualificate.
-- [ ] **Verifica utile e sufficiente.** Quale osservazione dimostra il comportamento richiesto e quale errore concreto rileva? Usare il metodo meno oneroso sufficiente e prove pertinenti già valide; i test locali proteggono i contratti dell'integrazione, senza ricollaudare indiscriminatamente l'upstream. Verificare che il controllo previsto sia effettivamente collegato ed eseguito. Fermare le verifiche quando l'evidenza basta.
-- [ ] **Esito completo e veritiero.** Il risultato osservato copre l'accettazione dell'intero processo, comprese le fasi necessarie e il recupero? Distinguere successo, fallimento osservato, blocco e stato non verificabile per dati assenti o obsoleti. Un commit, una CI verde o il successo di una sola fase attestano soltanto il proprio ambito. Per automazioni ricorrenti rendere visibili stato complessivo e causa con l'osservabilità esistente.
-- [ ] **Contesto corrente e adozione.** Le fonti autorevoli interessate, i chiamanti e i consumer effettivi concordano con il comportamento previsto? Ritirare nella stessa modifica istruzioni, controlli, test e percorsi resi superflui, preservando lavoro concorrente ed evidenze necessarie. Distinguere disponibilità nel repository, caricamento nei consumer e funzionamento osservato; una review precedente vale soltanto per la superficie esaminata rimasta invariata.
-
-L'esito può essere **mantenere**, **semplificare**, **sostituire** o **eliminare**, motivato nel lavoro ordinario; nessun registro o campo obbligatorio aggiuntivo. Se manca un'informazione decisiva, indicare il punto non verificato e la minima azione utile a risolverlo; non eliminare nel frattempo l'unica protezione di un'invariante necessaria. Questa checklist è uno strumento di giudizio: non aggiunge approvazioni, workflow CI o obblighi di review indipendente. Anche il suo costo resta soggetto alla sezione 1.
 
 ### Strumenti specialistici di analisi dei repository
 
