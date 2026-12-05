@@ -2,6 +2,9 @@
 
 <!-- Spiega in una o due frasi cosa cambia e perché rientra nello scope autorizzato. -->
 
+<!-- Applicare la checklist di RFC-0001 al comportamento interessato: https://github.com/skunklabs-uk/agent-os/blob/main/rfcs/RFC-0001-principles.md#checklist-per-implementazioni-e-controlli
+Riportare nel riepilogo le decisioni rilevanti; non occorre ricopiare o attestare ogni voce. -->
+
 ## Verifiche
 
 <!-- Per ogni verifica indica comando, test, ispezione o analisi ed esito osservato. Se una verifica rilevante non è stata eseguita, indica motivo e azione residua. -->

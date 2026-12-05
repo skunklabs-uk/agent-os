@@ -17,7 +17,7 @@ Applicare la [policy di prompt/handoff e scelta del modello](https://github.com/
 
 ## Scelte e verifiche
 
-Preferire eliminazione, riuso, capacità native e strumenti standard prima di soluzioni custom minime. Una complessità aggiunta deve risolvere un problema concreto e spiegare perché l'alternativa più semplice non basta, compreso il costo di manutenzione.
+Per implementazioni e review applicare la [checklist della RFC-0001](https://github.com/skunklabs-uk/agent-os/blob/main/rfcs/RFC-0001-principles.md#checklist-per-implementazioni-e-controlli) al comportamento interessato. Conservare motivazioni ed evidenze utili nelle fonti già usate, senza duplicare la checklist.
 
 Verificare il bisogno originale, il comportamento modificato e i chiamanti coinvolti con i controlli più piccoli che diano evidenza utile. Approfondire contratti, dati, dipendenze e confini architetturali solo quanto richiede l'impatto. Distinguere risultati osservati, deduzioni e verifiche non eseguite; una funzione non provata non è una funzione fallita.
 
