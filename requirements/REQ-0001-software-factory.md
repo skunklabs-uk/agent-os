@@ -14,6 +14,8 @@ Questo documento definisce il bisogno da soddisfare, i vincoli e i criteri di su
 
 Non definisce l'architettura tecnica, i formati definitivi degli artefatti o i meccanismi di orchestrazione, che devono essere decisi in documenti successivi e coerenti con questo requisito.
 
+Il flusso riguarda il lavoro di sviluppo affidato agli agenti. Non rende le automazioni operative dei progetti dipendenti da AI, sessioni o dispatch: una procedura schedulata già autorizzata segue la policy e il lifecycle del progetto, senza un nuovo handoff o una nuova approvazione a ogni esecuzione. Per Homelab le aspettative di disponibilità e manutenzione appartengono alla [policy applicativa del progetto](https://github.com/skunklabs-uk/homelab/blob/main/doc/application-criticality.md).
+
 ## Obiettivo
 
 Realizzare una Software Factory che riduca l'intervento umano ripetitivo nello sviluppo software assistito da AI, mantenendo il controllo umano su:
