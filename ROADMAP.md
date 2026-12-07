@@ -1,6 +1,6 @@
 # Roadmap strategica della Software Factory
 
-**Stato:** Draft — proposta di regia sottoposta al PO tramite PR; non modifica le autorizzazioni delle missioni.
+**Stato:** Active — regia strategica approvata dal PO il 2026-12-07; non modifica le autorizzazioni delle missioni.
 **Reality-check:** 2026-12-07.
 
 ## Scopo e governo
@@ -13,7 +13,7 @@ Per decidere o riprendere una missione, consultare le fonti correnti collegate e
 
 ## Direzione e priorità
 
-P0 è già approvata; P1–P4 sono raccomandazioni di regia, non nuove autorizzazioni né una sequenza obbligatoria. La remediation di sicurezza autorizzata procede senza attendere altre missioni.
+P0 conserva il mandato operativo già approvato; P1–P4 sono priorità strategiche approvate con la roadmap, non nuove autorizzazioni di esecuzione né una sequenza obbligatoria. La remediation di sicurezza autorizzata procede senza attendere altre missioni.
 
 | Priorità | Risultato strategico | Fonte autorevole e prossima decisione |
 | --- | --- | --- |
