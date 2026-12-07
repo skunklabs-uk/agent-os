@@ -18,6 +18,10 @@ L'obiettivo è ridurre il lavoro manuale ripetitivo, mantenere le decisioni nel 
 
 - [`PROMPT-HANDOFF.md`](PROMPT-HANDOFF.md): indicazioni essenziali per handoff e scelta del modello.
 
+## Roadmap strategica
+
+La [roadmap della Software Factory](ROADMAP.md) raccoglie la direzione strategica trasversale e i riferimenti alle missioni proprietarie, senza duplicarne né autorizzarne l'esecuzione.
+
 ## Missione corrente
 
 La missione #35 resta aperta. La UI OMP del percorso Homelab #2095 è stata
