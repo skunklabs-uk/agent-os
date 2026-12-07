@@ -28,7 +28,7 @@ L'automazione deve essere introdotta progressivamente e solo per attività matur
 
 ## Flusso desiderato
 
-Il flusso seguente descrive il comportamento atteso a livello funzionale. Non prescrive trigger, strumenti di orchestrazione, formati o componenti tecnici specifici.
+Il flusso seguente conserva lo scenario di origine e i relativi criteri di successo; non è il runbook per avviare incarichi oggi. Il consumer seriale e il protocollo RETURN sono [ritirati](../README.md#execution-and-retired-workspace-connection). Per il percorso operativo in uso e le prove disponibili consultare la [roadmap Active](../ROADMAP.md). L'adozione di un percorso diverso non dimostra da sola il soddisfacimento dei criteri qui elencati.
 
 1. L'utente definisce in ChatGPT una wave di lavoro.
 2. ChatGPT produce un handoff strutturato.
