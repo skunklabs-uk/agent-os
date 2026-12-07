@@ -42,11 +42,7 @@ Prefer homelab only with proportionate implementation/operating effort. Choose a
 
 - [workflow-profiles](SPEC-workflow-profiles.md): Active behavioral authority; bounded module acceptance is recorded in the outcome source below.
 - [team-execution](SPEC-team-execution.md): Active specification. Historical [bounded native execution evidence and selected-profile inventories](tasks/team-execution-evidence.md) retain the original experiments, not recurring procedures. The sandbox's exact-head final review is [Task50](https://github.com/skunklabs-uk/agent-os/issues/50). The real Osmani pilot is merged and closed with an explicitly accepted evidence-retention exception; [its owning closeout decision](https://github.com/skunklabs-uk/waypoint-db/issues/20#issuecomment-6116611891) records the outcome and limits. A separate [positive Pocock delivery](tasks/team-execution-evidence.md#positive-pocock-delivery--iwant523) was observed on IWANT#523. Final review at9559131 had no remaining findings; on 2026-10-12 the Product Owner accepted the bounded module and authorized Agent OS documentation PR/merge.
-- mobile-control, mcp-access: mission35 resta aperta. La distinta UI upstream
-  OMP di [Homelab #2095](https://github.com/skunklabs-uk/homelab/issues/2095)
-  è stata ritirata e il closeout non dimostra il controllo mobile del team né
-  l'accesso MCP. Per l'orchestrazione la fonte operativa è
-  [Homelab #2098](https://github.com/skunklabs-uk/homelab/issues/2098).
+- Mobile control and MCP access: [mission #35](https://github.com/skunklabs-uk/agent-os/issues/35) remains open. The separate upstream OMP UI in [Homelab #2095](https://github.com/skunklabs-uk/homelab/issues/2095) was retired; its closeout does not demonstrate mobile team control or MCP access. [Homelab #2098](https://github.com/skunklabs-uk/homelab/issues/2098) records the bounded adoption of Multica. For current operation and remaining rollout work, see [Homelab current state](https://github.com/skunklabs-uk/homelab/blob/main/doc/current-state.md) and [#2626](https://github.com/skunklabs-uk/homelab/issues/2626).
 
 The accepted workflow-profiles and team-execution outcomes and their bounded evidence remain in their module outcome sources. The completed execution plan is archived. The retired Homelab #2095 UI does not establish acceptance of Agent OS mobile-control/mcp-access. No complete MVP acceptance, IWANT main merge, production or deployment is inferred; mission35 stays open.
 
