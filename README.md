@@ -18,6 +18,10 @@ The goal is to reduce repetitive manual work, keep decisions in the repository, 
 
 - [`PROMPT-HANDOFF.md`](PROMPT-HANDOFF.md): concise handoff and model-selection guidance.
 
+## Strategic roadmap
+
+See the [Software Factory roadmap](ROADMAP.md) for cross-project strategic direction and links to the owning missions. It does not duplicate or authorize their execution.
+
 ## Current mission
 
 La missione #35 resta aperta. La UI OMP del percorso Homelab #2095 è stata
