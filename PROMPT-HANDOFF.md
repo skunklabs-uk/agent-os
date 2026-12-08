@@ -6,6 +6,8 @@
 
 Un incarico contiene il risultato richiesto, i confini e il contesto necessari al destinatario. Riusa i riferimenti accessibili; non imporre un front matter o metadati duplicati. Specifica repository, revisione o altre informazioni quando servono all'esecuzione.
 
+Per le missioni affidate agli agenti, rendi riconoscibili nell’issue GitHub già autorevole o nelle fonti che essa collega l’esito osservabile, il perimetro autorizzato e il DRI. Esplicita dipendenze e assunzioni solo se cambiano una decisione o una prova. Distingui i criteri del risultato e l’evidenza sufficiente dall’eventuale accettazione espressa: se richiesta, indica chi può darla e a quale risultato si riferisce. Se un impedimento cambia la prossima azione, registra cosa resta bloccato e quale prova o decisione lo sblocca; distingui il cambio di mezzo entro il mandato da una modifica dei criteri o dell’obiettivo riservata all’autorità competente. Applica la [RFC-0001](rfcs/RFC-0001-principles.md) per autorizzazioni, costi e arresto. Per un incarico circoscritto bastano i riferimenti e le condizioni già chiare: nessun formato o gate aggiuntivo.
+
 ## Scelta del modello
 
 Scegli un modello proporzionato a difficoltà, ambiguità, conseguenze e costo, rispettando la scelta dell'utente e i provider autorizzati. Delega quando il beneficio supera l'overhead; il coordinatore resta responsabile del risultato.
