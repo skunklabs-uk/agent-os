@@ -51,7 +51,7 @@ Aggiornare il checkout persistente tramite il normale workflow revisionato del r
 
 #### Evidenze di distribuzione e adozione corrente
 
-I tre worker SSH legacy sono ritirati; il checkout condiviso e la procedura di ricostruzione dei link nelle loro home sono storici e non sono istruzioni per i workspace Coder correnti. La procedura precedente e le osservazioni circoscritte restano nella [revisione registrata](https://github.com/skunklabs-uk/agent-os/blob/23e88ce70cd722112e28e9969c0a2ca81362e3ca/README.it.md#policy-per-prompt-handoff-e-scelta-del-modello) e nella [PR #70](https://github.com/skunklabs-uk/agent-os/pull/70).
+I tre worker SSH legacy sono ritirati; il checkout condiviso e la procedura di ricostruzione dei link nelle loro home sono storici e non sono istruzioni per i workspace correnti. La procedura precedente e le osservazioni circoscritte restano nella [revisione registrata](https://github.com/skunklabs-uk/agent-os/blob/23e88ce70cd722112e28e9969c0a2ca81362e3ca/README.it.md#policy-per-prompt-handoff-e-scelta-del-modello) e nella [PR #70](https://github.com/skunklabs-uk/agent-os/pull/70).
 
 Il rollout WSL resta aperto. Le traduzioni storiche del README discordano su distribuzione e caricamento Ubuntu; per Arch restano irrisolti persistenza e riferimenti alle sessioni. Le osservazioni circoscritte rimangono nelle [PR #74](https://github.com/skunklabs-uk/agent-os/pull/74), [PR #75](https://github.com/skunklabs-uk/agent-os/pull/75) e [PR #77](https://github.com/skunklabs-uk/agent-os/pull/77). Questo riordino documentale non risolve quelle discrepanze e non verifica i consumer correnti; quando serve adottare la policy, verificare l'installazione effettiva.
 
