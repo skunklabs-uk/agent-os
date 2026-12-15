@@ -51,7 +51,7 @@ Update the persistent checkout through the repository's normal reviewed workflow
 
 #### Distribution evidence and current adoption
 
-The three legacy SSH workers are retired; their shared checkout and home-link reconstruction procedure are historical, not instructions for current Coder workspaces. The previous procedure and its bounded observations remain in [the recorded revision](https://github.com/skunklabs-uk/agent-os/blob/23e88ce70cd722112e28e9969c0a2ca81362e3ca/README.md#prompt-handoff-and-model-selection-guidance) and [PR #70](https://github.com/skunklabs-uk/agent-os/pull/70).
+The three legacy SSH workers are retired; their shared checkout and home-link reconstruction procedure are historical, not instructions for current workspaces. The previous procedure and its bounded observations remain in [the recorded revision](https://github.com/skunklabs-uk/agent-os/blob/23e88ce70cd722112e28e9969c0a2ca81362e3ca/README.md#prompt-handoff-and-model-selection-guidance) and [PR #70](https://github.com/skunklabs-uk/agent-os/pull/70).
 
 The WSL rollout remains open. The historical README translations disagree about Ubuntu distribution/loading, and the Arch evidence retains unresolved persistence and session references. The bounded observations remain in [PR #74](https://github.com/skunklabs-uk/agent-os/pull/74), [PR #75](https://github.com/skunklabs-uk/agent-os/pull/75) and [PR #77](https://github.com/skunklabs-uk/agent-os/pull/77). This documentation cleanup neither resolves those discrepancies nor verifies current consumers; use the actual installation when adoption is required.
 
