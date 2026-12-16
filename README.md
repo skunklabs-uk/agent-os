@@ -22,12 +22,12 @@ The goal is to reduce repetitive manual work, keep decisions in the repository, 
 
 See the [Software Factory roadmap](ROADMAP.md) for cross-project strategic direction and links to the owning missions. It does not duplicate or authorize their execution.
 
-## Current mission
+## Mobile team control
 
-La missione #35 resta aperta. La UI OMP del percorso Homelab #2095 è stata
-ritirata; il suo closeout non completa il controllo mobile del team. La
-[capability map](CAPABILITY-MAP-agent-team.md) riporta stato e limiti. I moduli
-workflow-profiles e team-execution mantengono la loro accettazione limitata.
+The Product Owner [closed mission #35](https://github.com/skunklabs-uk/agent-os/issues/35#issuecomment-7760011622)
+because Orca Mobile meets the need for mobile team control. The
+[capability map](CAPABILITY-MAP-agent-team.md) distinguishes this outcome
+from MCP access and the scope of earlier module approvals.
 
 ## Documents under validation
 

@@ -42,9 +42,10 @@ Prefer homelab only with proportionate implementation/operating effort. Choose a
 
 - [workflow-profiles](SPEC-workflow-profiles.md): Active behavioral authority; bounded module acceptance is recorded in the outcome source below.
 - [team-execution](SPEC-team-execution.md): Active specification. Historical [bounded native execution evidence and selected-profile inventories](tasks/team-execution-evidence.md) retain the original experiments, not recurring procedures. The sandbox's exact-head final review is [Task50](https://github.com/skunklabs-uk/agent-os/issues/50). The real Osmani pilot is merged and closed with an explicitly accepted evidence-retention exception; [its owning closeout decision](https://github.com/skunklabs-uk/waypoint-db/issues/20#issuecomment-6116611891) records the outcome and limits. A separate [positive Pocock delivery](tasks/team-execution-evidence.md#positive-pocock-delivery--iwant523) was observed on IWANT#523. Final review at9559131 had no remaining findings; on 2026-10-12 the Product Owner accepted the bounded module and authorized Agent OS documentation PR/merge.
-- Mobile control and MCP access: [mission #35](https://github.com/skunklabs-uk/agent-os/issues/35) remains open. Neither the retired OMP UI in [Homelab #2095](https://github.com/skunklabs-uk/homelab/issues/2095) nor explicit assignment to Orca servers in [Homelab #3009](https://github.com/skunklabs-uk/homelab/issues/3009) demonstrates mobile team control or MCP access. See [Homelab current state](https://github.com/skunklabs-uk/homelab/blob/main/doc/current-state.md) for deployed capabilities.
+- Mobile control: the Product Owner [closed mission #35](https://github.com/skunklabs-uk/agent-os/issues/35#issuecomment-7760011622) because Orca Mobile meets the need. No dedicated mobile UI is required.
+- MCP access: the mobile decision does not verify MCP access. Neither the retired OMP UI in [Homelab #2095](https://github.com/skunklabs-uk/homelab/issues/2095) nor explicit assignment to Orca servers in [Homelab #3009](https://github.com/skunklabs-uk/homelab/issues/3009) establishes it. See [Homelab current state](https://github.com/skunklabs-uk/homelab/blob/main/doc/current-state.md) for deployed capabilities.
 
-The accepted workflow-profiles and team-execution outcomes and their bounded evidence remain in their module outcome sources. The completed execution plan is archived. The retired Homelab #2095 UI does not establish acceptance of Agent OS mobile-control/mcp-access. No complete MVP acceptance, IWANT main merge, production or deployment is inferred; mission35 stays open.
+The accepted workflow-profiles and team-execution outcomes and their bounded evidence remain in their module outcome sources. The completed execution plan is archived. No complete MVP acceptance, IWANT main merge, production or deployment is inferred.
 
 ## Process trace
 
@@ -59,9 +60,9 @@ Non sono più richiesti manutenzione del fork, npm, bundle desktop, updater,
 integrazione MCP dedicata o onboarding di runner per questi canali.
 
 Quella decisione riguarda esclusivamente il vecchio fork, i relativi asset e
-l'infrastruttura dedicata; non chiude la missione generale #35. L'8 novembre
+l'infrastruttura dedicata; non determinò la chiusura della #35. L'8 novembre
 2026 il Product Owner ha autorizzato in Homelab #2095 un percorso nuovo e
 distinto: UI upstream mantenuta per OMP, alternativa ai tre accessi SSH.
 La distinta UI è stata successivamente ritirata: #2095 è chiusa con evidenza
-del ritiro. Nessuna delle due iniziative è riattivata; mission35 resta aperta
-per la propria DoD più ampia. Lo stato operativo è linkato sopra.
+del ritiro. La successiva scelta di Orca Mobile non riattiva nessuna delle
+due iniziative.
