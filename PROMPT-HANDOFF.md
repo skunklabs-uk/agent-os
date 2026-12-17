@@ -12,6 +12,12 @@ Chiedi solo le decisioni riservate all’autorità competente. Per le scelte gi�
 
 Per le missioni affidate agli agenti, rendi riconoscibili nell’issue GitHub già autorevole o nelle fonti che essa collega l’esito osservabile, il perimetro autorizzato e il DRI. Esplicita dipendenze e assunzioni solo se cambiano una decisione o una prova. Distingui i criteri del risultato e l’evidenza sufficiente dall’eventuale accettazione espressa: se richiesta, indica chi può darla e a quale risultato si riferisce. Se un impedimento cambia la prossima azione, registra cosa resta bloccato e quale prova o decisione lo sblocca; distingui il cambio di mezzo entro il mandato da una modifica dei criteri o dell’obiettivo riservata all’autorità competente. Applica la [RFC-0001](rfcs/RFC-0001-principles.md) per autorizzazioni, costi e arresto. Per un incarico circoscritto bastano i riferimenti e le condizioni già chiare: nessun formato o gate aggiuntivo.
 
+## Ripresa del contesto
+
+Nel passaggio di consegne indica la decisione presa, la prova utile e ciò che resta da verificare. Per output estesi rimanda al punto preciso della fonte accessibile, ad esempio un commento, un intervallo di righe a una revisione o lo step di un run. Se il destinatario non può accedervi, includi il solo estratto necessario e segnala eventuali limiti.
+
+Alla ripresa verifica cosa è cambiato rispetto alla revisione o allo stato osservato. Riusa le evidenze ancora valide e recupera le parti mancanti o modificate. Se la sintesi ha perso un vincolo o manca un riferimento affidabile, consulta la fonte autorevole prima di decidere.
+
 ## Scelta del modello
 
 Scegli un modello proporzionato a difficoltà, ambiguità, conseguenze e costo, rispettando la scelta dell'utente e i provider autorizzati. Delega quando il beneficio supera l'overhead; il coordinatore resta responsabile del risultato.
