@@ -22,6 +22,12 @@ L'obiettivo è ridurre il lavoro manuale ripetitivo, mantenere le decisioni nel 
 
 La [roadmap della Software Factory](ROADMAP.md) raccoglie la direzione strategica trasversale e i riferimenti alle missioni proprietarie, senza duplicarne né autorizzarne l'esecuzione.
 
+## Retrospettive
+
+[Software Factory in ambiente Orca — 20 dicembre 2026](reviews/2026-12-20-retrospettiva-software-factory-orca.md):
+perché la conclusione dei task non ha sempre portato alla chiusura delle missioni.
+Analisi storica, non istruzioni operative.
+
 ## Controllo del team da mobile
 
 Il Product Owner ha [chiuso la missione #35](https://github.com/skunklabs-uk/agent-os/issues/35#issuecomment-7760011622)
