@@ -22,6 +22,12 @@ The goal is to reduce repetitive manual work, keep decisions in the repository, 
 
 See the [Software Factory roadmap](ROADMAP.md) for cross-project strategic direction and links to the owning missions. It does not duplicate or authorize their execution.
 
+## Retrospectives
+
+[Software Factory in Orca — 20 December 2026](reviews/2026-12-20-retrospettiva-software-factory-orca.md)
+(in Italian): why completed tasks did not always lead to completed missions.
+Historical findings, not operating instructions.
+
 ## Mobile team control
 
 The Product Owner [closed mission #35](https://github.com/skunklabs-uk/agent-os/issues/35#issuecomment-7760011622)
